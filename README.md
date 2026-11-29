@@ -1,24 +1,24 @@
 # PROTOCOLO DE FUGA — Instalação Ômega
 
-Versão **2.4-preview**, integrada à branch `main` (commit `84e95aa`). Jogo de escape room narrativo desenvolvido em Godot 4.7.2.
+Versão **2.4-preview.1** (rebuild da v2.4), baseada na branch `main`, commit `53d1f3c`. Jogo de escape room narrativo desenvolvido em Godot 4.7.2.
 
 ## Downloads e instalação
 
-### Android — APK arm64 v2.4-preview
+### Android — APK arm64 v2.4-preview.1
 
-[Baixar APK Android v2.4-preview](https://github.com/ettoremari/protocolo-de-fuga/releases/download/v2.4-preview/ProtocoloDeFuga_OMEGA_v2.4_debug.apk)
+[Baixar APK Android v2.4-preview.1](https://github.com/ettoremari/protocolo-de-fuga/releases/download/v2.4-preview.1/ProtocoloDeFuga_OMEGA_v2.4_preview.1_debug.apk)
 
 1. Baixe o APK em um dispositivo Android arm64.
 2. Abra o arquivo baixado. Se solicitado, permita a instalação de aplicativos para o navegador ou gerenciador de arquivos usado no download.
 3. Confirme **Instalar** e abra o jogo em orientação paisagem.
 
-**Atenção:** este é um APK de depuração (debug), assinado com uma chave diferente da release v2.3. Ele não atualiza por cima da versão v2.3 instalada. Para testar a prévia, desinstale a versão anterior antes de instalar este APK; desinstalar pode apagar dados locais do aplicativo. Para atualizar sem desinstalar, é necessário um APK assinado com a chave original da release.
+Este APK é de depuração (**debug**), com `versionCode` 18. Ele usa a mesma chave debug da prévia v2.4 anterior e pode atualizar essa instalação de teste. **Não** pode atualizar por cima da release estável v2.3, que foi assinada com outra chave. Para mudar da v2.3 para a prévia, será preciso desinstalar a versão estável antes; isso pode apagar dados locais. Este APK não é uma release estável assinada.
 
-### Windows — EXE x86-64 v2.4-preview
+### Windows — EXE x86-64 v2.4-preview.1
 
-[Baixar executável Windows v2.4-preview](https://github.com/ettoremari/protocolo-de-fuga/releases/download/v2.4-preview/ProtocoloDeFuga_v2.4.exe)
+[Baixar executável Windows autocontido v2.4-preview.1](https://github.com/ettoremari/protocolo-de-fuga/releases/download/v2.4-preview.1/ProtocoloDeFuga_v2.4_preview.1.exe)
 
-Baixe o arquivo e abra-o com duplo clique. É um executável para Windows x86-64 e não requer instalador. Como o arquivo não possui assinatura de código, o Windows pode exibir um aviso de editor desconhecido.
+Baixe e abra o arquivo com duplo clique. É um executável Windows x86-64 autocontido: o conteúdo do jogo está embutido, sem necessidade de baixar um arquivo `.pck` separado ou usar instalador. Como não possui assinatura de código, o Windows pode exibir um aviso de editor desconhecido.
 
 ### iPhone e iPad — versão Web/PWA
 
@@ -29,25 +29,26 @@ Baixe o arquivo e abra-o com duplo clique. É um executável para Windows x86-64
 3. Se aparecer **Abrir como App da Web**, mantenha a opção ativada e confirme em **Adicionar**.
 4. Abra o ícone criado e use o aparelho em paisagem.
 
-O PWA declara modo standalone e orientação paisagem. A primeira carga requer conexão e pode levar mais tempo por causa do tamanho dos recursos. Para compatibilidade e desempenho nos navegadores, a versão Web omite os dois vídeos Ogg de introdução. O comportamento de rotação pode variar conforme a versão do iOS/Safari; não foi testado em um iPhone físico.
+O PWA declara modo standalone e orientação paisagem. A versão publicada foi exportada da `main` no commit `53d1f3c`; a primeira carga exige conexão e pode levar mais tempo pelo tamanho dos recursos (~61 MiB). Para compatibilidade e desempenho nos navegadores, a versão Web omite os dois vídeos Ogg de introdução. O comportamento de rotação pode variar conforme a versão do iOS/Safari; não foi testado em um iPhone físico.
 
 ### Rodar o projeto no Godot
 
 1. Instale o **Godot 4.7.2**.
 2. Clone ou baixe este repositório e importe `project.godot` no Godot.
 3. Selecione `main.tscn` como cena principal e pressione **Executar Projeto (F6/F5)**.
-4. Para exportar, configure os templates de exportação e os SDKs necessários à plataforma. O preset Android gera `build/ProtocoloDeFuga_OMEGA_v2.4.apk` (arm64).
+4. Para exportar, configure os templates de exportação e os SDKs necessários à plataforma. O preset Android gera `build/ProtocoloDeFuga_OMEGA_v2.4.apk` (arm64, `versionCode` 18).
 
-O repositório não contém chave privada nem credenciais de assinatura Android. Uma release Android assinada para atualização in-place requer a chave original da release correspondente.
+O repositório não contém a chave privada nem as credenciais de assinatura da release Android v2.3. Uma atualização assinada in-place exige a chave original dessa release.
 
 ### Release estável anterior
 
-A versão **v2.3** permanece disponível como release estável assinada. Ela é separada da prévia 2.4:
+A versão **v2.3** permanece disponível como release estável assinada, separada das prévias 2.4:
 
 - [APK Android arm64 — v2.3 estável](https://github.com/ettoremari/protocolo-de-fuga/releases/download/v2.3/ProtocoloDeFuga_v2.3.apk)
 - [Executável Windows x86-64 — v2.3](https://github.com/ettoremari/protocolo-de-fuga/releases/download/v2.3/ProtocoloDeFuga_v2.3.exe)
 - [Notas e arquivos da release v2.3](https://github.com/ettoremari/protocolo-de-fuga/releases/tag/v2.3)
-- [Todos os arquivos da prévia v2.4](https://github.com/ettoremari/protocolo-de-fuga/releases/tag/v2.4-preview)
+- [Prévia v2.4 anterior](https://github.com/ettoremari/protocolo-de-fuga/releases/tag/v2.4-preview)
+- [Prévia atualizada v2.4-preview.1](https://github.com/ettoremari/protocolo-de-fuga/releases/tag/v2.4-preview.1)
 
 ## Premissa
 
